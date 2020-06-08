@@ -4,17 +4,17 @@ Arturo King:
 * Blocks: Visualforce Page not displaying for all community users.
 
 Carlos Bermudez:
-* 
-* 
+* Yesterday:
+* Today:
 
 Gabriel Cohavy:
-* 
-* 
+* Yesterday:
+* Today:
 
 Griffin Donovan:
-* 
-* 
+* Yesterday:
+* Today:
 
 Dillon Hughes:
-* 
-* 
+* Yesterday:
+* Today:
