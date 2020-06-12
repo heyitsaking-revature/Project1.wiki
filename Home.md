@@ -7,3 +7,4 @@ Here we document our daily standup discussions as we navigate through the projec
 * [06/09/2020](https://github.com/heyitsaking-revature/Project1/wiki/Daily-Standup:-06-09-2020)
 * [06/10/2020](https://github.com/heyitsaking-revature/Project1/wiki/Daily-Standup:-06-10-2020)
 * [06/11/2020](https://github.com/heyitsaking-revature/Project1/wiki/Daily-Standup:-06-11-2020)
+* [06/12/2020](https://github.com/heyitsaking-revature/Project1/wiki/Daily-Standup:-06-12-2020)
