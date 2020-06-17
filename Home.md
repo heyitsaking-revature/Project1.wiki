@@ -10,7 +10,7 @@ Component documentation:
 * [Automation](https://github.com/heyitsaking-revature/Project1/wiki/Automation)
 * [Objects](https://github.com/heyitsaking-revature/Project1/wiki/Objects)
 
-Here we document our daily standup discussions as we navigate through the project.
+Daily standup discussions:
 
 * [06/05/2020](https://github.com/heyitsaking-revature/Project1/wiki/Daily-Standup:-06-05-2020)
 * [06/08/2020](https://github.com/heyitsaking-revature/Project1/wiki/Daily-Standup:-06-08-2020)
