@@ -1,7 +1,8 @@
 Welcome to Can I Decide This With My Teammates's Project1 wiki!
 
 * ERD
-![ERD](Project 1/Untitled Diagram.png)
+
+![ERD](https://github.com/heyitsaking-revature/Project1/blob/master/Project%201/Untitled%20Diagram.png?raw=true)
 
 Component documentation:
 * Classes
