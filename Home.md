@@ -1,7 +1,7 @@
 Welcome to Can I Decide This With My Teammates's Project1 wiki!
 
 * ERD
-
+![ERD](Project 1/Untitled Diagram.png)
 
 Component documentation:
 * Classes
