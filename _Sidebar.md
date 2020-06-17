@@ -1,2 +1,0 @@
-* Daily Standups
-* Components
