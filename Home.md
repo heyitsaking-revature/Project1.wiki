@@ -6,7 +6,7 @@ Welcome to Can I Decide This With My Teammates's Project1 wiki!
 
 Component documentation:
 * [Classes](https://github.com/heyitsaking-revature/Project1/wiki/Classes)
-* [Visualforce Pages](https://github.com/heyitsaking-revature/Project1/wiki/Visualforce Pages)
+* [Visualforce Pages](https://github.com/heyitsaking-revature/Project1/wiki/Visualforce-Pages)
 * [Automation](https://github.com/heyitsaking-revature/Project1/wiki/Automation)
 * [Objects](https://github.com/heyitsaking-revature/Project1/wiki/Objects)
 
