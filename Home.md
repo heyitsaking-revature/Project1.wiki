@@ -7,6 +7,7 @@ Component documentation:
 * Classes
 * Pages
 * Automation
+* Objects
 
 Here we document our daily standup discussions as we navigate through the project.
 
