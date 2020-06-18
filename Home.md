@@ -18,3 +18,5 @@ Daily standup discussions:
 * [06/10/2020](https://github.com/heyitsaking-revature/Project1/wiki/Daily-Standup:-06-10-2020)
 * [06/11/2020](https://github.com/heyitsaking-revature/Project1/wiki/Daily-Standup:-06-11-2020)
 * [06/12/2020](https://github.com/heyitsaking-revature/Project1/wiki/Daily-Standup:-06-12-2020)
+
+[Retrospective](https://github.com/heyitsaking-revature/Project1/wiki/Retrospective)
